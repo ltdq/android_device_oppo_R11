@@ -168,3 +168,7 @@ vendor/lib/libchromatix_s5k2t7sx_zsl_preview_professional.so
 vendor/etc/sensors/sensor_def_16051.conf
 vendor/etc/sensors/sensor_def_16103.conf
 vendor/etc/sensors/sensor_def_16118.conf
+# Wi-Fi board data
+vendor/etc/wifi/bdwlan_16051.bin
+vendor/etc/wifi/bdwlan_16051_second.bin
+vendor/etc/wifi/bdwlan_16103_second.bin
