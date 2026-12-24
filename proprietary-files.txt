@@ -13,3 +13,26 @@ vendor/firmware/tp/16103/16103_FW_S3320_JDI.img
 vendor/firmware/tp/16103/16103_Limit_data.img
 vendor/firmware/tp/16118/16118_FW_S3508_SYNAPTICS.img
 vendor/firmware/tp/16118/16118_Limit_data.img
+
+# Audio - Board calibration
+vendor/etc/acdbdata/16051/Bluetooth_cal.acdb
+vendor/etc/acdbdata/16051/General_cal.acdb
+vendor/etc/acdbdata/16051/Global_cal.acdb
+vendor/etc/acdbdata/16051/Handset_cal.acdb
+vendor/etc/acdbdata/16051/Hdmi_cal.acdb
+vendor/etc/acdbdata/16051/Headset_cal.acdb
+vendor/etc/acdbdata/16051/Speaker_cal.acdb
+vendor/etc/acdbdata/16051/adsp_avs_config.acdb
+vendor/etc/acdbdata/16103/Bluetooth_cal.acdb;SYMLINK=vendor/etc/acdbdata/16118/Bluetooth_cal.acdb
+vendor/etc/acdbdata/16103/General_cal.acdb;SYMLINK=vendor/etc/acdbdata/16118/General_cal.acdb
+vendor/etc/acdbdata/16103/Global_cal.acdb
+vendor/etc/acdbdata/16103/Handset_cal.acdb;SYMLINK=vendor/etc/acdbdata/16118/Handset_cal.acdb
+vendor/etc/acdbdata/16103/Hdmi_cal.acdb;SYMLINK=vendor/etc/acdbdata/16118/Hdmi_cal.acdb
+vendor/etc/acdbdata/16103/Headset_cal.acdb
+vendor/etc/acdbdata/16103/Speaker_cal.acdb
+vendor/etc/acdbdata/16118/Global_cal.acdb
+vendor/etc/acdbdata/16118/Headset_cal.acdb
+vendor/etc/acdbdata/16118/Speaker_cal.acdb
+
+# Audio - Board routing
+vendor/etc/mixer_paths_16103.xml:vendor/etc/audio/sku_16103/mixer_paths_mtp.xml;SYMLINK=vendor/etc/audio/sku_16118/mixer_paths_mtp.xml
