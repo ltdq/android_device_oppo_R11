@@ -172,3 +172,23 @@ vendor/etc/sensors/sensor_def_16118.conf
 vendor/etc/wifi/bdwlan_16051.bin
 vendor/etc/wifi/bdwlan_16051_second.bin
 vendor/etc/wifi/bdwlan_16103_second.bin
+
+# Fingerprint firmware
+vendor/firmware/a_fp.b00
+vendor/firmware/a_fp.b01
+vendor/firmware/a_fp.b02
+vendor/firmware/a_fp.b03
+vendor/firmware/a_fp.b04
+vendor/firmware/a_fp.b05
+vendor/firmware/a_fp.b06
+vendor/firmware/a_fp.b07
+vendor/firmware/a_fp.mdt
+vendor/firmware/b_fp.b00
+vendor/firmware/b_fp.b01
+vendor/firmware/b_fp.b02
+vendor/firmware/b_fp.b03
+vendor/firmware/b_fp.b04
+vendor/firmware/b_fp.b05
+vendor/firmware/b_fp.b06
+vendor/firmware/b_fp.b07
+vendor/firmware/b_fp.mdt
