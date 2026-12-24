@@ -6,9 +6,13 @@ include device/oppo/sdm660-common/common.mk
 
 $(call inherit-product-if-exists, vendor/oppo/R11/R11-vendor.mk)
 
+# Display
 PRODUCT_PACKAGES += vendor.lineage.livedisplay-service.r11
 
-# Navigation keys
+# Overlays
 DEVICE_PACKAGE_OVERLAYS += $(DEVICE_PATH)/overlay
+PRODUCT_PACKAGES += FrameworkResOverlay16103
+
+# Navigation keys
 PRODUCT_COPY_FILES += \
     $(DEVICE_PATH)/configs/keylayout/touchpanel_kpd.kl:$(TARGET_COPY_OUT_VENDOR)/usr/keylayout/touchpanel_kpd.kl
