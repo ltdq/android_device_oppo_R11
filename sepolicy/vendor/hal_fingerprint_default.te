@@ -1,0 +1,2 @@
+# The front sensor registers KEY_HOMEPAGE on uinput-fpc.
+allow hal_fingerprint_default uhid_device:chr_file rw_file_perms;
