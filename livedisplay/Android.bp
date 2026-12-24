@@ -1,0 +1,19 @@
+// SPDX-License-Identifier: Apache-2.0
+
+cc_binary {
+    name: "vendor.lineage.livedisplay-service.r11",
+    vendor: true,
+    relative_install_path: "hw",
+    init_rc: ["vendor.lineage.livedisplay-service.r11.rc"],
+    srcs: [
+        "service.cpp",
+        ":vendor.lineage.livedisplay-sysfs-se",
+    ],
+    header_libs: ["vendor.lineage.livedisplay-sysfs-headers"],
+    shared_libs: [
+        "libbase",
+        "libbinder_ndk",
+        "libutils",
+        "vendor.lineage.livedisplay-V1-ndk",
+    ],
+}

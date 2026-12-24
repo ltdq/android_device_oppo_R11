@@ -1,0 +1,21 @@
+# SPDX-License-Identifier: Apache-2.0
+
+on init
+    trigger set-r11-panel-perms
+
+on boot
+    trigger set-r11-panel-perms
+
+on set-r11-panel-perms && property:ro.boot.product.vendor.sku=16103
+    chown system system /sys/devices/virtual/graphics/fb0/cabc
+
+on set-r11-panel-perms && property:ro.boot.product.vendor.sku=16051
+    chown system system /sys/devices/virtual/graphics/fb0/hbm
+
+on set-r11-panel-perms && property:ro.boot.product.vendor.sku=16118
+    chown system system /sys/devices/virtual/graphics/fb0/hbm
+
+service vendor.livedisplay-r11 /vendor/bin/hw/vendor.lineage.livedisplay-service.r11
+    class hal
+    user system
+    group system
