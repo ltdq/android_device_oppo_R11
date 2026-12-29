@@ -11,7 +11,9 @@ PRODUCT_PACKAGES += vendor.lineage.livedisplay-service.r11
 
 # Overlays
 DEVICE_PACKAGE_OVERLAYS += $(DEVICE_PATH)/overlay
-PRODUCT_PACKAGES += FrameworkResOverlay16103
+PRODUCT_PACKAGES += \
+    FrameworkResOverlay16103 \
+    FrameworkResOverlay16118
 
 # Navigation keys
 PRODUCT_COPY_FILES += \
